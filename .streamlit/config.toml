@@ -1,0 +1,8 @@
+# Tema "Hujan Teal" (palet sama dengan rain-theme.sh)
+[theme]
+base = "dark"
+primaryColor = "#5fb3a8"
+backgroundColor = "#1c2b33"
+secondaryBackgroundColor = "#213641"
+textColor = "#c8d3e0"
+font = "sans serif"
